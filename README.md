@@ -30,7 +30,7 @@ Multi-provider AI desktop client — Gemini, OpenAI, OpenRouter, Groq, and any O
 
 **Stack:** Python · PySide6 · SQLite · Streaming
 
-[![Repo](https://img.shields.io/badge/→%20View%20Repo-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uaydemir633-dotcom/Project-Kizen-Client)
+[![Repo](https://img.shields.io/badge/→%20View%20Repo-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kizen-dev/Project-Kizen-Client)
 
 </td>
 <td width="50%" valign="top">
@@ -42,7 +42,7 @@ Hardware-aware Windows maintenance — SSD/HDD detection, DISM/SFC repairs, cach
 
 **Stack:** Batch · PowerShell · Zero dependencies
 
-[![Repo](https://img.shields.io/badge/→%20View%20Repo-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uaydemir633-dotcom/Project-Kizen-Optimizer)
+[![Repo](https://img.shields.io/badge/→%20View%20Repo-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kizen-dev/Project-Kizen-Optimizer)
 
 </td>
 </tr>
@@ -56,7 +56,7 @@ Keep-style local notes app — pin, color tags, labels, full-text search, archiv
 
 **Stack:** Python · PySide6 · SQLite
 
-[![Repo](https://img.shields.io/badge/→%20View%20Repo-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uaydemir633-dotcom/Project-Kizen-Notes)
+[![Repo](https://img.shields.io/badge/→%20View%20Repo-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kizen-dev/Project-Kizen-Notes)
 
 </td>
 <td width="50%" valign="top">
@@ -80,7 +80,7 @@ Modular update engine — checks GitHub releases, downloads, verifies SHA256, an
 
 **Stack:** Python · Sockets · Groq · gTTS
 
-[![Repo](https://img.shields.io/badge/→%20View%20Archive-lightgrey?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uaydemir633-dotcom/Project-Kizen-JARVIS)
+[![Repo](https://img.shields.io/badge/→%20View%20Archive-lightgrey?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kizen-dev/Project-Kizen-JARVIS)
 
 </td>
 </tr>
@@ -122,9 +122,9 @@ Modular update engine — checks GitHub releases, downloads, verifies SHA256, an
 
 <div align="center">
 
-  <img src="https://github-stats-extended.vercel.app/api?username=uaydemir633-dotcom&show_icons=true&theme=tokyonight&hide_border=true" alt="Kizen's GitHub Stats" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api?username=kizen-dev&show_icons=true&theme=tokyonight&hide_border=true" alt="Kizen's GitHub Stats" height="180" />
 
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=uaydemir633-dotcom&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=kizen-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180" />
 
 </div>
 
