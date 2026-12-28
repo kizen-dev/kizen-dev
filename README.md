@@ -109,9 +109,9 @@ Keep-style local notes app — pin, color tags, labels, full-text search, archiv
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=kizen-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Kizen's GitHub Stats" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api?username=kizen-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Kizen's GitHub Stats" height="180" />
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kizen-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=kizen-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180" />
 
 </div>
 
