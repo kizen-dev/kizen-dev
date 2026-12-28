@@ -61,12 +61,12 @@ Keep-style local notes app — pin, color tags, labels, full-text search, archiv
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ Project-Kizen Auto-Updater
-Modular update engine — checks GitHub releases, downloads, verifies SHA256, and safely rolls back on failure.
+### ⚙️ Project-Kizen Version Checker
+Lightweight release notifier — queries GitHub releases on startup, compares versions, and notifies the user when a newer release is available. No downloads, no installation — just a link to the release page.
 
-**Status:** 🔒 Private — Client integration after Notes.
+**Status:** 🚧 **In progress (v0.1.0)** — GitHub API check + Client notification
 
-**Stack:** Python · GitHub API · SHA256
+**Stack:** Python · GitHub API · QThread
 
 [![Repo](https://img.shields.io/badge/→%20Coming%20Soon-lightgrey?style=for-the-badge&logo=github&logoColor=white)](#)
 
@@ -92,7 +92,7 @@ Modular update engine — checks GitHub releases, downloads, verifies SHA256, an
 
 - 🎉 **Just shipped:** **Project-Kizen Notes v1.0.0** — stable release with version history, trash/archive, grid & list views, dark/light/system themes, label management, image support, Markdown export, and ZIP backup.
 - 🚀 **Also live:** **Project-Kizen Client v1.3.0** — PySide6 migration complete, live markdown streaming, native Qt dialogs, DPI-aware layout.
-- 🔭 **Working on:** **Project-Kizen Auto-Updater** — SHA256-verified update engine with rollback support.
+- 🔭 **Working on:** **Project-Kizen Version Checker** — queries GitHub releases on startup and notifies the user when a newer version is available.
 - 🌱 **Learning:** Streaming state machines, Qt6 polish, multi-provider AI orchestration, agentic patterns.
 - 💬 **Ask me about:** Multi-provider AI streaming, PySide6 migration, Windows batch automation, local LLM endpoints (Ollama, LM Studio).
 
