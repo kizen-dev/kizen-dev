@@ -1,112 +1,53 @@
 <div align="center">
 
-  <img src="https://avatars.githubusercontent.com/u/286623151?v=4" width="220" alt="Kizen Logo" />
+<a href="https://github.com/kizen-dev"> <img src="https://avatars.githubusercontent.com/u/286623151?v=4" width="140" alt="Kizen Logo" /> </a>
 
-  # ⚡ Kizen
+# ⚡ Kizen
 
-  [![Python](https://img.shields.io/badge/Python-3.10%2B-0078d4?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-  [![PySide6](https://img.shields.io/badge/UI-PySide6-41cd52?style=flat-square&logo=qt&logoColor=white)](https://doc.qt.io/qtforpython/)
-  [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square&logo=windows&logoColor=white)]()
-  [![License](https://img.shields.io/badge/License-MIT-00e5ff?style=flat-square)](https://github.com/kizen-dev/Project-Kizen-Client/blob/main/LICENSE)
+**Local-first desktop apps & Windows utilities — built for speed, privacy, and zero bloat.**
 
-  **Building the Kizen Ecosystem — one tool at a time.**
+<sub>İstanbul, Türkiye  ·  Open-source ecosystem under MIT</sub>
+
+<br /><br />
+
+     
 
 </div>
 
----
+<br />
+
+<table> <tr> <td width="33%" align="center" valign="top"> <strong>🔒 Local-First &amp; Offline</strong><br /> <sub>No cloud lock-in, no mandatory accounts — SQLite-backed workspaces that stay on your machine.</sub> </td> <td width="33%" align="center" valign="top"> <strong>🪶 Minimal &amp; Native</strong><br /> <sub>Responsive PySide6 (Qt 6) desktop UIs and dependency-free Windows maintenance scripts.</sub> </td> <td width="33%" align="center" valign="top"> <strong>📦 Modular Ecosystem</strong><br /> <sub>Focused tools designed to work cleanly on their own and ship iteratively under MIT.</sub> </td> </tr> </table>
+
+<br />
 
 ## 🚀 The Kizen Ecosystem
 
-> A modular suite of desktop applications and system utilities.
+<table> <tr> <td width="33.3%" valign="top"> <h3>🤖 Project-Kizen Client</h3> <p> <img src="https://img.shields.io/badge/v1.3.0-stable-41cd52?style=flat-square" alt="v1.3.0 stable" /> </p> <p>Multi-provider AI desktop client supporting Gemini, OpenAI, OpenRouter, Groq, and OpenAI-compatible local endpoints (Ollama, LM Studio).</p> <ul> <li>Live markdown streaming</li> <li>Thread-safe, DPI-aware Qt 6 UI</li> <li>Fully offline workspace</li> </ul> <p><code>Python</code> · <code>PySide6</code> · <code>SQLite</code></p> <a href="https://github.com/kizen-dev/Project-Kizen-Client"> <img src="https://img.shields.io/badge/View_Repo-→-00bfff?style=for-the-badge&logo=github&logoColor=white" alt="View Project-Kizen-Client" /> </a> </td> <td width="33.3%" valign="top"> <h3>📝 Project-Kizen Notes</h3> <p> <img src="https://img.shields.io/badge/v1.0.0-stable-41cd52?style=flat-square" alt="v1.0.0 stable" /> </p> <p>Fast, Keep-style local note-taking app with a clean, distraction-free interface. Zero cloud, zero accounts.</p> <ul> <li>Pin, labels, color tags &amp; full-text search</li> <li>Rich text, images &amp; version history</li> <li>Markdown export &amp; ZIP backup</li> </ul> <p><code>Python</code> · <code>PySide6</code> · <code>SQLite</code></p> <a href="https://github.com/kizen-dev/Project-Kizen-Notes"> <img src="https://img.shields.io/badge/View_Repo-→-00bfff?style=for-the-badge&logo=github&logoColor=white" alt="View Project-Kizen-Notes" /> </a> </td> <td width="33.3%" valign="top"> <h3>🛠 Project-Kizen Optimizer</h3> <p> <img src="https://img.shields.io/badge/v1.3.1-stable-41cd52?style=flat-square" alt="v1.3.1 stable" /> </p> <p>Hardware-aware Windows maintenance utility with smart disk detection and learned duration estimation.</p> <ul> <li>SSD TRIM vs. HDD defrag &amp; DISM/SFC</li> <li>Deep cache, WER &amp; dump cleanup</li> <li>Telemetry shutdown, zero dependencies</li> </ul> <p><code>Batch</code> · <code>PowerShell</code></p> <a href="https://github.com/kizen-dev/Project-Kizen-Optimizer"> <img src="https://img.shields.io/badge/View_Repo-→-00bfff?style=for-the-badge&logo=github&logoColor=white" alt="View Project-Kizen-Optimizer" /> </a> </td> </tr> </table>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 Project-Kizen Client
-Multi-provider AI desktop client — Gemini, OpenAI, OpenRouter, Groq, and any OpenAI-compatible endpoint (Ollama, LM Studio).
-
-**Live:** ✅ **v1.3.0 (PySide6 stable)** — Live markdown streaming, native Qt UI
-
-**Stack:** Python · PySide6 · SQLite · Streaming
-
-[![Repo](https://img.shields.io/badge/→%20View%20Repo-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kizen-dev/Project-Kizen-Client)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛠️ Project-Kizen Optimizer
-Hardware-aware Windows maintenance — SSD/HDD detection, DISM/SFC repairs, cache purges, telemetry shutdown.
-
-**Live:** ✅ **v1.3.1 (stable)** — SSD TRIM vs HDD defrag, browser cache, WER/dumps
-
-**Stack:** Batch · PowerShell · Zero dependencies
-
-[![Repo](https://img.shields.io/badge/→%20View%20Repo-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kizen-dev/Project-Kizen-Optimizer)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 📝 Project-Kizen Notes
-Keep-style local notes app — pin, color tags, labels, full-text search, archive, trash, version history, rich text, image support, and Markdown export. Fully offline, no cloud, no account.
-
-**Status:** ✅ **v1.0.0 (public)** — PySide6 + SQLite, dark/light/system themes, grid & list views, ZIP backup
-
-**Stack:** Python · PySide6 · SQLite
-
-[![Repo](https://img.shields.io/badge/→%20View%20Repo-00bfff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kizen-dev/Project-Kizen-Notes)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🧭 Currently
-
-- 🎉 **Just shipped:** **Project-Kizen Notes v1.0.0** — stable release with version history, trash/archive, grid & list views, dark/light/system themes, label management, image support, Markdown export, and ZIP backup.
-- 🚀 **Also live:** **Project-Kizen Client v1.3.0** — PySide6 migration complete, live markdown streaming, native Qt dialogs, DPI-aware layout.
-- 🌱 **Learning:** Streaming state machines, Qt6 polish, multi-provider AI orchestration, agentic patterns.
-- 💬 **Ask me about:** Multi-provider AI streaming, PySide6 migration, Windows batch automation, local LLM endpoints (Ollama, LM Studio).
-
----
+<br />
 
 ## 🧰 Tech Stack
 
-**Languages & Frameworks**
+<table> <tr> <td><strong>Languages &amp; UI</strong></td> <td> <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PySide6-41cd52?style=flat-square&logo=qt&logoColor=white" alt="PySide6" /> <img src="https://img.shields.io/badge/Batch-4d4d4d?style=flat-square&logo=windows&logoColor=white" alt="Batch" /> <img src="https://img.shields.io/badge/PowerShell-5391fe?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" /> </td> </tr> <tr> <td><strong>Data &amp; Tooling</strong></td> <td> <img src="https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Windows-0078d4?style=flat-square&logo=windows&logoColor=white" alt="Windows" /> </td> </tr> <tr> <td><strong>AI &amp; Endpoints</strong></td> <td> <img src="https://img.shields.io/badge/Google_Gemini-8e75b2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" /> <img src="https://img.shields.io/badge/OpenRouter-6467f2?style=flat-square&logo=openai&logoColor=white" alt="OpenRouter" /> <img src="https://img.shields.io/badge/Groq-f55036?style=flat-square&logo=openai&logoColor=white" alt="Groq" /> <img src="https://img.shields.io/badge/Ollama\_%2F_LM_Studio-1a1b27?style=flat-square&logo=ollama&logoColor=white" alt="Ollama and LM Studio" /> </td> </tr> </table>
 
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![PySide6](https://img.shields.io/badge/PySide6-41cd52?style=flat-square&logo=qt&logoColor=white)
-![Batch](https://img.shields.io/badge/Batch-4d4d4d?style=flat-square&logo=windows&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391fe?style=flat-square&logo=powershell&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white)
+<br />
 
-**AI & Tools**
+## 🧭 Focus
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini-8e75b2?style=flat-square&logo=googlegemini&logoColor=white)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-6467f2?style=flat-square&logo=openai&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-f55036?style=flat-square&logo=openai&logoColor=white)
-![Git](https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white)
+* **Latest release:** `Project-Kizen-Notes v1.0.0` (grid & list views, dark/light/system themes, archive/trash, version history).
+* **Currently exploring:** Streaming state machines, Qt 6 polish, multi-provider AI orchestration, and agentic patterns.
+* **Ask me about:** Multi-provider AI streaming, PySide6 architecture, Windows batch automation, and local LLM endpoints.
 
----
+<br />
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<div align="center"> <img src="https://github-stats-extended.vercel.app/api?username=kizen-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Kizen's GitHub Stats" height="175" /> <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=kizen-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="175" /> </div>
 
-  <img src="https://github-stats-extended.vercel.app/api?username=kizen-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Kizen's GitHub Stats" height="180" />
-
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=kizen-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180" />
-
-</div>
-
----
+<br />
 
 <div align="center">
 
-*⚡ Build small. Ship fast. Version by version.*
+<sub><b>⚡ Build small. Ship fast. Version by version.</b></sub><br /> <sub> <a href="https://x.com/kizen_dev">X (@kizen_dev)</a> · <a href="https://github.com/kizen-dev">GitHub</a> · <a href="https://github.com/kizen-dev?tab=repositories">All Repositories</a> </sub>
 
 </div>
