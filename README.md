@@ -60,18 +60,6 @@ Keep-style local notes app — pin, color tags, labels, full-text search, archiv
 
 </td>
 </tr>
-<tr>
-<td colspan="2" valign="top">
-
-### ⚫ Legacy: Project-Kizen JARVIS
-*Archived.* The original microservice-based AI assistant with socket architecture. A great learning experience that shaped the current Kizen architecture.
-
-**Stack:** Python · Sockets · Groq · gTTS
-
-[![Repo](https://img.shields.io/badge/→%20View%20Archive-lightgrey?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kizen-dev/Project-Kizen-JARVIS)
-
-</td>
-</tr>
 </table>
 
 ---
